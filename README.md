@@ -4,6 +4,7 @@
 
 <br/>
 
+<a href="https://blockwright.online"><img src="https://img.shields.io/badge/Blockwright-Studio-e8621c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blockwright" /></a>
 <a href="mailto:yourguyric@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-4fe3e0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=PirotKiller&style=for-the-badge&color=f6c443&label=Profile+views" alt="Profile views" />
 
@@ -16,6 +17,7 @@ public class Pirot extends Developer {
     String   role      = "Minecraft plugin & mod dev · full-stack web dev";
     String[] platforms = {"Paper", "Spigot", "Fabric", "NeoForge", "Forge"};
     String[] web       = {"Next.js", "React", "Node.js", "MongoDB", "Stripe"};
+    String   studio    = "Blockwright → blockwright.online";
     String   loves     = "RPG server cores, custom mobs, hardcore modes & minigames";
     boolean  openToWork = true;
 }
@@ -62,7 +64,14 @@ public class Pirot extends Developer {
 
 ### 🤝 Need a plugin, mod or website?
 
-I build custom Minecraft plugins & mods for servers and creators, plus websites & web apps for businesses.
+<a href="https://blockwright.online">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./assets/blockwright-logo-light.svg" />
+    <img src="./assets/blockwright-logo.svg" width="320" alt="Blockwright" />
+  </picture>
+</a>
+
+I build custom Minecraft plugins & mods for servers and creators through **[Blockwright](https://blockwright.online)**: send a brief, get a quote, and follow every milestone in the client portal.
 Got a big idea? **[Drop me an email](mailto:yourguyric@gmail.com)** and let's build it.
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
