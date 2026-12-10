@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://blockwright.online"><img src="https://img.shields.io/badge/Blockwright-Studio-e8621c?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Blockwright" /></a>
-<a href="mailto:yourguyric@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-4fe3e0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:pirotkiller@gmail.com"><img src="https://img.shields.io/badge/Hire_me-Email-4fe3e0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=PirotKiller&style=for-the-badge&color=f6c443&label=Profile+views" alt="Profile views" />
 
 </div>
@@ -72,6 +72,6 @@ public class Pirot extends Developer {
 </a>
 
 I build custom Minecraft plugins & mods for servers and creators through **[Blockwright](https://blockwright.online)**: send a brief, get a quote, and follow every milestone in the client portal.
-Got a big idea? **[Drop me an email](mailto:yourguyric@gmail.com)** and let's build it.
+Got a big idea? **[Drop me an email](mailto:pirotkiller@gmail.com)** and let's build it.
 
 <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
