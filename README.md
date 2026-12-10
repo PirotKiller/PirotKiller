@@ -54,7 +54,7 @@ public class Pirot extends Developer {
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=PirotKiller&theme=transparent&hide_border=true&background=0D1117&ring=17DD62&fire=F6C443&currStreakLabel=17DD62&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9AA7B8" width="49%" alt="GitHub streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PirotKiller&layout=compact&hide_border=true&bg_color=0D1117&title_color=17DD62&text_color=E6EDF3&langs_count=8" width="40%" alt="Top languages" />
+  <img src="https://raw.githubusercontent.com/PirotKiller/PirotKiller/output/top-langs.svg" width="49%" alt="Most used languages" />
 </p>
 
 <picture>
