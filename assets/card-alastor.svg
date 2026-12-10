@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 186" width="480" height="186" role="img" aria-label="Alastor: Fabric client mod adding a custom Alastor mob with its own model, animations and generated data.">
+<style>.c{animation:in .7s ease-out both} @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ic{animation:bob 4.5s ease-in-out infinite} @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5c8a" stop-opacity=".14"/><stop offset=".55" stop-color="#ff5c8a" stop-opacity="0"/></linearGradient></defs>
+<g class="c">
+<rect x=".5" y=".5" width="479" height="185" rx="14" fill="#0d1117" stroke="#2b3445"/>
+<rect x=".5" y=".5" width="479" height="185" rx="14" fill="url(#g)"/>
+<rect x="0" y="22" width="4" height="30" rx="2" fill="#ff5c8a"/>
+<text x="24" y="46" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Alastor</text>
+<g class="ic"><g ><polygon points="438,22 456,31.0 438,40.0 420,31.0" fill="#d6336c"/><polygon points="420,31.0 438,40.0 438,58.0 420,49.0" fill="#a61e4d"/><polygon points="456,31.0 438,40.0 438,58.0 456,49.0" fill="#7a1238"/><polyline points="420,31.0 438,40.0 456,31.0" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="1.5"/></g></g>
+<text x="24" y="78" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa7b8">Fabric client mod adding a custom Alastor mob with its</text><text x="24" y="98" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa7b8">own model, animations and generated data.</text>
+<g transform="translate(24,148)"><rect width="59" height="22" rx="11" fill="#ff5c8a" fill-opacity=".12" stroke="#ff5c8a" stroke-opacity=".45"/><text x="30" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#ff5c8a">Fabric</text></g><g transform="translate(91,148)"><rect width="46" height="22" rx="11" fill="#ff5c8a" fill-opacity=".12" stroke="#ff5c8a" stroke-opacity=".45"/><text x="23" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#ff5c8a">Java</text></g><g transform="translate(145,148)"><rect width="87" height="22" rx="11" fill="#ff5c8a" fill-opacity=".12" stroke="#ff5c8a" stroke-opacity=".45"/><text x="44" y="15" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace" font-size="11.5" fill="#ff5c8a">Custom mob</text></g>
+</g>
+</svg>
