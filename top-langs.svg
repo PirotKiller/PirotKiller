@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Most used languages">
+<style>
+.t{font:600 18px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#17DD62}
+.l{font:400 13.5px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#E6EDF3}
+.p{font:400 13px 'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#9AA7B8}
+.it{animation:in .5s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+.bar{animation:grow .9s ease-out both;transform-origin:25px 63px}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+</style>
+<rect width="495" height="195" rx="4.5" fill="#0D1117"/>
+<text x="25" y="38" class="t">Most Used Languages</text>
+<clipPath id="c"><rect x="25" y="58" width="445" height="10" rx="5"/></clipPath>
+<g clip-path="url(#c)"><g class="bar"><rect x="25.00" y="58" width="296.14" height="10" fill="#b07219"/><rect x="321.14" y="58" width="106.25" height="10" fill="#3178c6"/><rect x="427.39" y="58" width="15.53" height="10" fill="#e34c26"/><rect x="442.92" y="58" width="11.92" height="10" fill="#f1e05a"/><rect x="454.84" y="58" width="7.61" height="10" fill="#663399"/><rect x="462.45" y="58" width="7.55" height="10" fill="#3572A5"/></g></g>
+<g class="it" style="animation-delay:0.15s"><circle cx="30" cy="94" r="5" fill="#b07219"/><text x="43" y="98" class="l">Java</text><text x="225" y="98" class="p" text-anchor="end">66.5%</text></g><g class="it" style="animation-delay:0.23s"><circle cx="260" cy="94" r="5" fill="#3178c6"/><text x="273" y="98" class="l">TypeScript</text><text x="455" y="98" class="p" text-anchor="end">23.9%</text></g><g class="it" style="animation-delay:0.31s"><circle cx="30" cy="118" r="5" fill="#e34c26"/><text x="43" y="122" class="l">HTML</text><text x="225" y="122" class="p" text-anchor="end">3.5%</text></g><g class="it" style="animation-delay:0.39s"><circle cx="260" cy="118" r="5" fill="#f1e05a"/><text x="273" y="122" class="l">JavaScript</text><text x="455" y="122" class="p" text-anchor="end">2.7%</text></g><g class="it" style="animation-delay:0.47s"><circle cx="30" cy="142" r="5" fill="#663399"/><text x="43" y="146" class="l">CSS</text><text x="225" y="146" class="p" text-anchor="end">1.7%</text></g><g class="it" style="animation-delay:0.55s"><circle cx="260" cy="142" r="5" fill="#3572A5"/><text x="273" y="146" class="l">Python</text><text x="455" y="146" class="p" text-anchor="end">1.7%</text></g>
+</svg>
