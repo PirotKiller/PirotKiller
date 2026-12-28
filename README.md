@@ -15,10 +15,10 @@
 ```java
 public class Pirot extends Developer {
     String   role      = "Minecraft plugin & mod dev · full-stack web dev";
-    String[] platforms = {"Paper", "Spigot", "Fabric", "NeoForge", "Forge"};
+    String[] platforms = {"Paper", "Spigot", "Fabric", "NeoForge", "Forge", "Create add-ons"};
     String[] web       = {"Next.js", "React", "Node.js", "MongoDB", "Stripe"};
     String   studio    = "Blockwright → blockwright.online";
-    String   loves     = "RPG server cores, custom mobs, hardcore modes & minigames";
+    String   loves     = "custom dimensions, boss fights, RPG cores & minigames";
     boolean  openToWork = true;
 }
 ```
@@ -30,6 +30,19 @@ public class Pirot extends Developer {
   <br/>
   <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,mongodb,vercel,git,github,vscode&perline=9" alt="Web stack & tools" />
 </p>
+
+### 🔥 Latest drops
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/PirotKiller/create-riftworks"><img src="./assets/card-riftworks.svg" width="100%" alt="Create: Riftworks" /></a></td>
+    <td width="50%"><a href="https://github.com/PirotKiller/vesper"><img src="./assets/card-vesper.svg" width="100%" alt="Vesper, the Hollow Sun" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/PirotKiller/bowling"><img src="./assets/card-bowling.svg" width="100%" alt="Bowling" /></a></td>
+    <td width="50%"><a href="https://github.com/PirotKiller/bedwars-explosives"><img src="./assets/card-bedwars.svg" width="100%" alt="BedWars Explosives" /></a></td>
+  </tr>
+</table>
 
 ### ⛏️ Featured builds
 
@@ -48,7 +61,7 @@ public class Pirot extends Developer {
   </tr>
 </table>
 
-<sub>…plus a bunch of private server builds: custom spawns, minigames like SkyRace, challenge modes, and client work.</sub>
+<sub>…plus 40+ client commissions in the past year and a stack of private server builds: custom spawns, manhunts, challenge modes and more.</sub>
 
 ### 📈 Activity
 
